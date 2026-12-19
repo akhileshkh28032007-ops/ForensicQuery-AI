@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ForensicQuery AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🔍 ForensicQuery AI</h1>
+        <p>Digital Investigation Assistant</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>📁 Evidence Vault</h2>
+            <p>Upload your investigation documents.</p>
+
+            <input type="file" id="fileInput" accept=".pdf,.txt,.csv">
+            <button onclick="uploadFile()">Upload Evidence</button>
+
+            <h3>Uploaded Documents</h3>
+            <ul id="documentList"></ul>
+        </section>
+
+        <section class="card">
+            <h2>🤖 AI Investigation</h2>
+            <div id="chatBox">
+                <p class="welcome">Welcome! Upload evidence and ask questions about your case.</p>
+            </div>
+
+            <div class="input-area">
+                <input type="text" id="question"
+                    placeholder="Ask a question about your evidence...">
+                <button onclick="sendMessage()">Ask AI</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

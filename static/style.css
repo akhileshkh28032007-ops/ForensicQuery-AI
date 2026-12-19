@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0b1120;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(120deg, #111c35, #24164a);
+    padding: 30px 45px;
+    border-bottom: 1px solid #334155;
+}
+
+header h1 {
+    font-size: 30px;
+    color: #a78bfa;
+}
+
+header p {
+    color: #94a3b8;
+    margin-top: 8px;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 25px;
+    padding: 35px;
+}
+
+.card {
+    background: #151f32;
+    border: 1px solid #293750;
+    border-radius: 15px;
+    padding: 25px;
+    min-height: 400px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+    color: #c4b5fd;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #aab7ca;
+    margin-bottom: 20px;
+}
+
+input[type="file"] {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 20px 0;
+    background: #0b1120;
+    color: white;
+    border: 1px solid #475569;
+    border-radius: 8px;
+}
+
+button {
+    background: #7c3aed;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #a855f7;
+    transform: translateY(-2px);
+}
+
+h3 {
+    margin-top: 30px;
+    color: #e2e8f0;
+}
+
+#documentList {
+    margin-top: 15px;
+    padding-left: 20px;
+    color: #cbd5e1;
+}
+
+#documentList li {
+    margin: 10px 0;
+}
+
+#chatBox {
+    height: 300px;
+    overflow-y: auto;
+    background: #0b1120;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.welcome {
+    color: #94a3b8;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+.input-area input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border-radius: 8px;
+    border: 1px solid #475569;
+    background: #0b1120;
+    color: white;
+    outline: none;
+}
+
+.input-area input:focus {
+    border-color: #a78bfa;
+}
+
+.message {
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.user-message {
+    background: #312e81;
+}
+
+.ai-message {
+    background: #1e293b;
+    border-left: 3px solid #a78bfa;
+}
+
+@media (max-width: 800px) {
+    main {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    header {
+        padding: 20px;
+    }
+}
